@@ -209,3 +209,40 @@ h3{font-size:23px}
 .wave{gap:1px}
 .years{padding:10px}
 }
+
+.languages{display:flex;align-items:center;font-size:14px;font-weight:700}
+.languages span,.languages a{padding:9px 7px}
+.languages span{color:var(--teal);text-decoration:underline;text-underline-offset:5px}
+.languages a:hover{color:var(--teal)}
+footer{gap:20px;align-items:baseline}
+footer p{font-size:13px;margin:6px 0 0;max-width:90ch}
+footer a{white-space:nowrap}
+#faq details>p:has(+ul){margin-bottom:8px}
+#faq ul{color:#405566}
+@media(min-width:851px) and (max-width:980px){
+.bar .btn{padding:10px 15px;gap:8px}
+.brand{font-size:23px}
+.brand img{width:42px}
+}
+@media(max-width:850px){
+.languages{margin-left:auto}
+.bar .btn{margin-left:0}
+footer{flex-direction:column}
+}
+@media(max-width:380px){.bar .btn{display:none}}
+@media(min-width:381px) and (max-width:520px){
+.bar{gap:7px}
+.bar .btn{font-size:12px;padding:8px 10px}
+.bar .btn span{display:none}
+}
+@media(min-width:851px) and (max-width:1100px){
+.years{max-width:40%;padding:12px 15px;font-size:13px;right:4%}
+.sound{left:6%;padding:12px 15px;font-size:14px}
+}
+@media(max-width:520px){
+.languages a,.languages span{padding:12px 8px}
+.years{max-width:42%;padding:10px}
+.sound{max-width:45%;padding:10px;font-size:13px}
+}
+:lang(ru) h1{font-size:clamp(34px,3.55vw,52px)}
+@media(max-width:850px){:lang(ru) h1{font-size:clamp(25px,7.35vw,52px)}}
