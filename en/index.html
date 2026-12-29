@@ -27,7 +27,7 @@
 <div class="eyebrow">Natalia Petrova</div>
 <h1>Professional English for <em>Dental Practice</em></h1>
 <p>I’ll help you communicate confidently with patients and colleagues in English, write your CV and cover letter, and prepare for a job interview abroad.</p>
-<div class="actions"><a href="#services" class="btn">Choose a service <span>↗</span></a><a class="more" href="#about">About me <span>↓</span></a></div>
+<div class="actions"><a href="#services" class="btn">Choose a service <span>↗</span></a><a class="more" href="#about">About me <span>↓</span></a><a class="telegram" href="https://t.me/dentgrasp" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
 </div></div>
 <div class="visual">
 <img class="portrait" src="../assets/portrait.jpg" alt="Natalia Petrova, illustrative portrait">
@@ -49,7 +49,7 @@
 <div class="duration"><b>30</b> minutes</div>
 <div><h3 id="welcome-title">Free consultation</h3>
 <p>We’ll discuss when you need English, assess your current level and choose a session format that suits you.</p></div>
-<a class="btn" href="#contacts" data-choice="0" aria-label="Book a free consultation">Book now <span>↗</span></a>
+<a class="btn" href="#contacts" data-choice="free" aria-label="Book a free consultation">Book now <span>↗</span></a>
 </aside>
 <div class="cards"></div></section>
 <section id="career" class="tint pad"><div class="wrap"><h2>Working abroad</h2>
@@ -81,15 +81,22 @@
 <details><summary>What should I bring to a mock interview?</summary><p>Bring your CV, the job description if available and examples from your practice without identifying patient information. If you don’t have a specific vacancy in mind, tell me which role you’re aiming for.</p></details>
 </section>
 <section id="contacts" class="pad"><div class="wrap contact">
-<div><h2>Book a consultation</h2><p>Tell me where you need English, whether it’s a patient appointment, a job interview, a conference presentation or reading research. I’ll contact you to arrange a time.</p><a href="mailto:dentgrasp@gmail.com">dentgrasp@gmail.com</a></div>
-<form><label>Your name<input name="person" required autocomplete="given-name" maxlength="70"></label>
-<label>Telegram or email<input name="contact" required maxlength="120" placeholder="@username or email"></label>
-<label>Which option interests you?<select name="service"><option>Free consultation · 30 minutes</option></select></label>
+<div><h2>Book a consultation</h2><p>Tell me where you need English, whether it’s a patient appointment, a job interview, a conference presentation or reading research. I’ll contact you to arrange a time.</p><a href="mailto:dentgrasp@gmail.com">dentgrasp@gmail.com</a><div class="direct"><a class="telegram" href="https://t.me/dentgrasp" target="_blank" rel="noopener noreferrer">Telegram · @dentgrasp ↗</a></div></div>
+<form><label>Your name<input name="person" required pattern=".*\S.*" autocomplete="given-name" maxlength="70"></label>
+<label>Telegram or email<input name="contact" required pattern=".*\S.*" maxlength="120" placeholder="@username or email"></label>
+<label>Which option interests you?<select name="service" required></select></label>
 <label>Message<textarea rows="2" name="message" maxlength="650" placeholder="For example, I’d like to prepare for an interview"></textarea></label>
-<button class="btn">Prepare email <span>↗</span></button>
-<small>Your email app will open. Review your message and send it to Natalia.</small>
-<div id="fallback" hidden><label>If your email app doesn’t open, copy your request and send it to dentgrasp@gmail.com<textarea readonly rows="6"></textarea></label></div>
+<small>Please leave out any patient information. Choose an app, review the draft and press Send in that app. <a href="privacy/" target="_blank" rel="noopener">Privacy policy</a></small>
+<div class="channels">
+<button class="btn" type="submit" value="telegram">Telegram ↗</button>
+<button class="btn secondary" type="submit" value="email">Email ↗</button>
+</div>
+<div id="fallback" hidden><p></p><textarea aria-label="Message preview" readonly rows="5"></textarea>
+<div class="channels"><button id="copy" type="button">Copy message</button>
+<button type="button" id="sent">I’ve sent my message ✓</button></div></div>
+<p role="status" id="receipt" tabindex="-1" hidden>Thank you! You marked your request as sent. Natalia will be in touch soon to arrange a time.</p>
 </form></div></section>
 </main>
-<footer class="wrap"><div>© DentGrasp 2026 · Natalia Petrova · Tax ID AE8834038<p>These services are provided solely for consultation, information and language support. They do not constitute medical or educational activities.</p></div><a href="#top">Back to top ↑</a></footer>
+<a class="quick-chat" hidden href="https://t.me/dentgrasp" aria-label="Message Natalia on Telegram" target="_blank" rel="noopener noreferrer"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 3 2 11q-2 1 0 1.7l5 1.5 10-6.7q1-.5.3.3l-8 7.5 8 5.3q1.5 1 2-1L22.5 5Q23 2 21 3Z"/></svg></a>
+<footer class="wrap"><div>© DentGrasp 2026 · Natalia Vladimirovna Petrova · Professional income taxpayer · Tax ID AE8834038<p>These services are provided solely for consultation, information and language support. They do not constitute medical or educational activities.</p><a class="policy" href="privacy/">Privacy policy</a></div><a href="#top">Back to top ↑</a></footer>
 </body></html>

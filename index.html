@@ -27,7 +27,7 @@
 <div class="eyebrow">Наталья Петрова</div>
 <h1>Профессиональный английский для <em>стоматологической практики</em></h1>
 <p>Помогу уверенно общаться с пациентами и коллегами на английском, написать резюме и сопроводительное письмо, подготовиться к собеседованию в клинике за рубежом.</p>
-<div class="actions"><a href="#services" class="btn">Выбрать услугу <span>↗</span></a><a class="more" href="#about">Обо мне <span>↓</span></a></div>
+<div class="actions"><a href="#services" class="btn">Выбрать услугу <span>↗</span></a><a class="more" href="#about">Обо мне <span>↓</span></a><a class="telegram" href="https://t.me/dentgrasp" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
 </div></div>
 <div class="visual">
 <img class="portrait" src="assets/portrait.jpg" alt="Наталья Петрова, иллюстративный портрет">
@@ -49,7 +49,7 @@
 <div class="duration"><b>30</b> минут</div>
 <div><h3 id="welcome-title">Бесплатная консультация</h3>
 <p>Обсудим, где вам нужен английский, оценим ваш уровень и выберем подходящий формат сессий.</p></div>
-<a class="btn" href="#contacts" data-choice="0" aria-label="Записаться на бесплатную консультацию">Записаться <span>↗</span></a>
+<a class="btn" href="#contacts" data-choice="free" aria-label="Записаться на бесплатную консультацию">Записаться <span>↗</span></a>
 </aside>
 <div class="cards"></div></section>
 <section id="career" class="tint pad"><div class="wrap"><h2>Карьера за рубежом</h2>
@@ -81,16 +81,23 @@
 <details><summary>Что подготовить к пробному собеседованию?</summary><p>Пригодятся описание вакансии, резюме и примеры из вашей практики. Если конкретной вакансии пока нет, расскажите, на какую должность вы ориентируетесь.</p></details>
 </section>
 <section id="contacts" class="pad"><div class="wrap contact">
-<div><h2>Записаться на консультацию</h2><p>Расскажите, в какой ситуации вам нужен английский. Я свяжусь с вами, чтобы договориться о времени.</p><a href="mailto:dentgrasp@gmail.com">dentgrasp@gmail.com</a></div>
-<form><label>Ваше имя<input name="person" required autocomplete="given-name" maxlength="70"></label>
-<label>Telegram или электронная почта<input name="contact" required maxlength="120" placeholder="@username или email"></label>
-<label>Какой вариант вас интересует?<select name="service"><option>Бесплатная консультация · 30 минут</option></select></label>
+<div><h2>Записаться на консультацию</h2><p>Расскажите, в какой ситуации вам нужен английский. Я свяжусь с вами, чтобы договориться о времени.</p><a href="mailto:dentgrasp@gmail.com">dentgrasp@gmail.com</a><div class="direct"><a class="telegram" href="https://t.me/dentgrasp" target="_blank" rel="noopener noreferrer">Telegram · @dentgrasp ↗</a></div></div>
+<form><label>Ваше имя<input name="person" required pattern=".*\S.*" autocomplete="given-name" maxlength="70"></label>
+<label>Telegram или электронная почта<input name="contact" required pattern=".*\S.*" maxlength="120" placeholder="@username или email"></label>
+<label>Какой вариант вас интересует?<select name="service" required></select></label>
 <label>Сообщение<textarea rows="2" name="message" maxlength="650" placeholder="Например, хочу подготовиться к интервью"></textarea></label>
-<button class="btn">Подготовить письмо <span>↗</span></button>
-<small>Откроется ваша почта. Проверьте письмо и отправьте его Наталье.</small>
-<div id="fallback" hidden><label>Если почта не открылась, скопируйте заявку и отправьте на dentgrasp@gmail.com<textarea readonly rows="6"></textarea></label></div>
+<small>Не указывайте данные пациентов. Выберите приложение, проверьте текст и нажмите «Отправить» в нём. <a href="privacy/" target="_blank" rel="noopener">Политика конфиденциальности</a></small>
+<div class="channels">
+<button class="btn" type="submit" value="telegram">В Telegram ↗</button>
+<button class="btn secondary" type="submit" value="email">На почту ↗</button>
+</div>
+<div id="fallback" hidden><p></p><textarea aria-label="Текст заявки" readonly rows="5"></textarea>
+<div class="channels"><button id="copy" type="button">Скопировать текст</button>
+<button type="button" id="sent">Я отправил(а) заявку ✓</button></div></div>
+<p role="status" id="receipt" tabindex="-1" hidden>Спасибо! Вы отметили заявку как отправленную. Наталья скоро свяжется с вами, чтобы согласовать время.</p>
 </form></div></section>
 </main>
-<footer class="wrap"><div>© DentGrasp 2026 · Наталья Петрова · УНП AE8834038
-<p>Услуги носят исключительно консультативно-информационный и лингвистический характер, не являются медицинской или образовательной деятельностью.</p></div><a href="#top">Наверх ↑</a></footer>
+<a class="quick-chat" hidden href="https://t.me/dentgrasp" aria-label="Написать Наталье в Telegram" target="_blank" rel="noopener noreferrer"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 3 2 11q-2 1 0 1.7l5 1.5 10-6.7q1-.5.3.3l-8 7.5 8 5.3q1.5 1 2-1L22.5 5Q23 2 21 3Z"/></svg></a>
+<footer class="wrap"><div>© DentGrasp 2026 · Петрова Наталья Владимировна · Плательщик налога на профессиональный доход · УНП AE8834038
+<p>Услуги носят исключительно консультативно-информационный и лингвистический характер, не являются медицинской или образовательной деятельностью.</p><a class="policy" href="privacy/">Политика конфиденциальности</a></div><a href="#top">Наверх ↑</a></footer>
 </body></html>

@@ -2,7 +2,7 @@ const english = document.documentElement.lang === 'en'
 const root = english ? '../' : ''
 const services = english ? [
   {
-    id: 'basic', title: 'English for dental appointments', price: '90 BYN', format: '60 minutes', terms: '2 500 ₽',
+    id: 'basic', title: 'English for dental appointments', format: '60 minutes',
     intro: 'Practise speaking English with patients in a one-to-one online consultation. Bring a situation from your practice where you often struggle to find the right words, and we’ll work through it together.',
     groups: [
       ['The initial consultation', 'Practise starting a conversation, asking about symptoms and taking a medical history.', 'Learn to explain a treatment plan and describe X-ray findings in language your patient can understand.'],
@@ -10,7 +10,7 @@ const services = english ? [
     ]
   },
   {
-    id: 'advanced', title: 'Challenging clinical conversations', price: '120 BYN', format: '60 minutes', terms: '3 300 ₽',
+    id: 'advanced', title: 'Challenging clinical conversations', format: '60 minutes',
     intro: 'In this one-to-one online session, we’ll work through challenging conversations with patients and colleagues. Practise discussing clinical cases, reassuring anxious patients and resolving conflicts.',
     groups: [
       ['Clinical case discussions', 'Role-play conversations with patients and colleagues.', 'Review anonymised cases and X-rays to practise explaining your observations.', 'As a language exercise, draft sample treatment plans in line with professional standards and discuss them in English.'],
@@ -18,15 +18,15 @@ const services = english ? [
     ]
   },
   {
-    id: 'cv', title: 'CV and cover letter', price: 'From 160 BYN', terms: 'Basic editing · 160–220 BYN / 4 400–6 000 ₽<br>Extended editing · 220–300 BYN / 6 000–8 200 ₽<br>Full preparation · 300–400 BYN / 8 200–10 500 ₽', format: 'Delivered in Word and PDF',
-    intro: 'I’ll edit your existing documents in 5 days or prepare a new CV and cover letter in 7–10 days. I’ll tailor your CV to a specific vacancy and check it against NZDC and AHPRA standards.',
+    id: 'cv', title: 'CV and cover letter', format: 'Delivered in Word and PDF',
+    intro: 'I’ll edit your existing documents in 5 days or prepare a new CV and cover letter in 7–10 calendar days. I’ll tailor your CV to a specific vacancy and check it against NZDC and AHPRA standards.',
     groups: [
       ['Editing and tailoring your documents', 'I’ll review your experience, skills and career goals in the context of the Australian and New Zealand job markets. We’ll discuss the suggested edits during a 30-minute Zoom call.', 'I’ll check your CV against NZDC and AHPRA standards, organise the information according to international practice and highlight achievements and skills relevant to the position.', 'I’ll optimise your CV for applicant tracking systems (ATS).', 'Your cover letter will explain why you’re a good fit for the role, taking local business culture and employer expectations into account.', 'The basic package suits early-career professionals. The extended package is for experienced candidates. The scope of editing depends in part on how many positions you’ve held.'],
-      ['Full CV and cover letter preparation', 'I’ll interview you in Russian or English to discuss your skills, experience and career goals.', 'I’ll prepare your CV with NZDC and AHPRA standards and ATS requirements in mind, highlighting any relevant international experience.', 'Your cover letter will explain your motivation for working in the country, your understanding of local dental standards and the clinic’s culture, and your readiness to adapt to a new workplace.', 'The final cost depends on the number of documents and the scope of work.']
+      ['Full CV and cover letter preparation', 'I’ll interview you in English to discuss your skills, experience and career goals.', 'I’ll prepare your CV with NZDC and AHPRA standards and ATS requirements in mind, highlighting any relevant international experience.', 'Your cover letter will explain your motivation for working in the country, your understanding of local dental standards and the clinic’s culture, and your readiness to adapt to a new workplace.', 'Unlimited CV revisions are included for 10 working days after you receive your CV.', 'The final cost depends on the number of documents and the scope of work.']
     ]
   },
   {
-    id: 'interview', title: 'Mock interview', price: 'From 190 BYN', terms: 'Express 190 BYN · Full interview 320 BYN', format: 'Interview in English',
+    id: 'interview', title: 'Mock interview', format: 'Interview in English',
     intro: 'Rehearse an interview for a dental clinic in Australia or New Zealand. Choose a 75-minute session with verbal feedback or a 90–120-minute interview with written recommendations.',
     groups: [
       ['Express interview · 75 minutes', 'Rehearse answers to common interview questions and discuss clinical cases.', 'Get immediate feedback on typical scenarios, mistakes and answers that might raise concerns for employers.', 'Practise adjusting your approach and presenting your experience clearly.'],
@@ -35,7 +35,7 @@ const services = english ? [
   }
 ] : [
   {
-    id: 'basic', title: 'Английский на приёме', price: '90 BYN', format: '60 минут', terms: '2 500 ₽',
+    id: 'basic', title: 'Английский на приёме', format: '60 минут',
     intro: 'На индивидуальной онлайн-консультации отработаем базовые навыки общения с пациентом на английском. Выберите ситуацию из своей практики, в которой вам бывает трудно подобрать слова.',
     groups: [
       ['Первичный приём', 'Потренируемся начинать разговор, уточнять жалобы и собирать анамнез.', 'Обсудим, как объяснить план лечения и рассказать простым языком, что видно на рентгеновском снимке.'],
@@ -43,7 +43,7 @@ const services = english ? [
     ]
   },
   {
-    id: 'advanced', title: 'Сложные диалоги в клинике', price: '120 BYN', format: '60 минут', terms: '3 300 ₽',
+    id: 'advanced', title: 'Сложные диалоги в клинике', format: '60 минут',
     intro: 'На индивидуальной онлайн-сессии разберём сложные разговоры с пациентами и коллегами. Потренируемся обсуждать клинические случаи, снижать тревогу пациента и разрешать конфликты.',
     groups: [
       ['Обсуждение клинических случаев', 'Разыграем диалоги врача с пациентом и врача с коллегой.', 'Разберём учебные клинические случаи и рентгеновские снимки на обезличенных примерах.', 'В учебных целях составим типовые планы лечения по стандартам и обсудим их на английском.'],
@@ -51,15 +51,15 @@ const services = english ? [
     ]
   },
   {
-    id: 'cv', title: 'Резюме и сопроводительное письмо', price: 'от 160 BYN', terms: 'Базовая правка · 160–220 BYN / 4 400–6 000 ₽<br>Расширенная правка · 220–300 BYN / 6 000–8 200 ₽<br>Под ключ · 300–400 BYN / 8 200–10 500 ₽', format: 'Готовые документы в Word и PDF',
-    intro: 'Отредактирую ваши документы за 5 дней или подготовлю их под ключ за 7–10 дней. Адаптирую резюме под конкретную вакансию и проверю его на соответствие стандартам NZDC и AHPRA.',
+    id: 'cv', title: 'Резюме и сопроводительное письмо', format: 'Готовые документы в Word и PDF',
+    intro: 'Отредактирую ваши документы за 5 дней или подготовлю их под ключ за 7–10 календарных дней. Адаптирую резюме под конкретную вакансию и проверю его на соответствие стандартам NZDC и AHPRA.',
     groups: [
       ['Правка и адаптация документов', 'Изучу ваш опыт, навыки и карьерные цели с учётом требований рынка труда Австралии и Новой Зеландии. Правки обсудим в Zoom за 30 минут.', 'Проверю резюме на соответствие стандартам NZDC и AHPRA. Выстрою структуру по международным стандартам, выделю важные для вакансии компетенции и достижения.', 'Адаптирую резюме для систем автоматического отбора кандидатов (ATS).', 'В сопроводительном письме объясню, почему вы подходите на эту позицию, с учётом местной деловой культуры и ожиданий работодателя.', 'Базовый пакет подойдёт начинающим специалистам, расширенный рассчитан на опытных. Объём правок зависит в том числе от количества мест работы.'],
-      ['Подготовка документов под ключ', 'Проведу подробное интервью на русском или английском. Обсудим ваши навыки, опыт и карьерные цели.', 'Составлю резюме с учётом стандартов NZDC и AHPRA и требований систем отбора ATS. Выделю международный опыт, если он важен для вакансии.', 'В письме покажу вашу мотивацию работать в выбранной стране, знание местных стандартов стоматологической практики, понимание культуры клиники и готовность адаптироваться.', 'Итоговая стоимость зависит от количества документов и глубины проработки.']
+      ['Подготовка документов под ключ', 'Проведу подробное интервью на русском языке. Обсудим ваши навыки, опыт и карьерные цели.', 'Составлю резюме с учётом стандартов NZDC и AHPRA и требований систем отбора ATS. Выделю международный опыт, если он важен для вакансии.', 'В письме покажу вашу мотивацию работать в выбранной стране, знание местных стандартов стоматологической практики, понимание культуры клиники и готовность адаптироваться.', 'В течение 10 рабочих дней после получения резюме вы можете запросить любое количество правок резюме.', 'Итоговая стоимость зависит от количества документов и глубины проработки.']
     ]
   },
   {
-    id: 'interview', title: 'Пробное собеседование', price: 'от 190 BYN', terms: 'Экспресс 190 BYN · Полная версия 320 BYN', format: 'Интервью на английском',
+    id: 'interview', title: 'Пробное собеседование', format: 'Интервью на английском',
     intro: 'Проведём пробное интервью на английском для работы в клинике Австралии или Новой Зеландии. Можно выбрать экспресс-разбор ответов за 75 минут или подробное интервью на 90–120 минут с письменными рекомендациями.',
     groups: [
       ['Экспресс-симуляция · 75 минут', 'Отрепетируем ответы на основные вопросы работодателя и обсудим клинические случаи.', 'Сразу разберём типичные сценарии, ошибки и ответы, которые могут насторожить работодателя.', 'Подскажу, как скорректировать поведение на собеседовании и точнее рассказать о своём опыте.'],
@@ -70,12 +70,42 @@ const services = english ? [
 const form = document.querySelector('form')
 const select = form.elements.service
 const rates = document.querySelector('#rates')
-rates.innerHTML = english
-  ? '<a href="#contacts" data-choice="0">Consultation · 30 minutes <strong>Free ↗</strong></a>'
-  : '<a href="#contacts" data-choice="0">Консультация · 30 минут <strong>Бесплатно ↗</strong></a>'
-services.forEach(({id, title, price, format, terms, intro, groups}, i) => {
-  select.add(new Option(title))
-  rates.insertAdjacentHTML('beforeend', `<a href="#contacts" data-choice="${i+1}"><span>${title}<small>${terms}</small></span><strong>${price} ↗</strong></a>`)
+// One entry per bookable option, shared by pricing and the enquiry form.
+const promptOption = new Option(english ? 'Choose a service' : 'Выберите услугу', '')
+promptOption.disabled = true
+select.add(promptOption)
+const offers = [
+  ['free', 'Бесплатная консультация', 'Free consultation', '30', '', '', ''],
+  ['basic', 'Английский на приёме', 'English for dental appointments', '60', '90', '2 500', '35'],
+  ['advanced', 'Сложные диалоги в клинике', 'Challenging clinical conversations', '60', '120', '3 300', '45'],
+  ['cv-basic', 'Базовая правка', 'Basic editing', '', '160–220', '4 400–6 000', '50–80'],
+  ['cv-extended', 'Расширенная правка', 'Extended editing', '', '220–300', '6 000–8 200', '80–105'],
+  ['cv-full', 'Подготовка под ключ', 'Full preparation', '', '300–400', '8 200–10 500', '100–135'],
+  ['express', 'Экспресс', 'Express interview', '75', '190', '5 200', '65'],
+  ['full', 'Полное собеседование', 'Full interview', '90–120', '300', '8 200', '110']
+]
+const groupTitles = english
+  ? ['Consultations', 'CV and cover letter', 'Mock interview']
+  : ['Консультации', 'Резюме и сопроводительное письмо', 'Пробное собеседование']
+let group
+offers.forEach(([key, ru, en, minutes, byn, rub, usd], index) => {
+  const section = [0, 3, 6].indexOf(index)
+  if (section >= 0) {
+    group = document.createElement('optgroup')
+    group.label = groupTitles[section]
+    select.append(group)
+    rates.insertAdjacentHTML('beforeend', `<h3>${group.label}</h3>`)
+  }
+  const title = english ? en : ru
+  const time = minutes ? ' · ' + minutes + (english ? ' min' : ' мин') : ''
+  const price = usd ? (english ? '$' + usd + ' USD' : byn + ' BYN') : (english ? 'Free' : 'Бесплатно')
+  const label = (key.startsWith('cv-') ? (english ? 'CV · ' : 'Резюме · ') : key === 'express' && !english ? 'Собеседование · ' : '') + title + time
+  group.append(new Option(label + (usd ? ' · ' + price : ''), key))
+  rates.insertAdjacentHTML('beforeend', `<a href="#contacts" data-choice="${key}">
+    <span>${title}${time}</span><strong>${price} ↗${!english && rub ? '<small>'+rub+' ₽</small>' : ''}</strong></a>`)
+})
+select.value = 'free'
+services.forEach(({id, title, format, intro, groups}, i) => {
   const section = document.querySelector(i < 2 ? '#english .cards' : '#career .cards')
   section.insertAdjacentHTML('beforeend', `
     <article id="${id}">
@@ -89,12 +119,20 @@ services.forEach(({id, title, price, format, terms, intro, groups}, i) => {
           ${groups.map(([heading, ...items]) => `<h4>${heading}</h4>
             <ul>${items.map(item => '<li>'+item+'</li>').join('')}</ul>`).join('')}
         </details>
-        <div class="cost"><a href="#prices">${english ? 'Pricing' : 'Стоимость'} ↓</a><a href="#contacts" data-choice="${i+1}">${english ? 'Book now' : 'Записаться'} ↗</a></div>
+        <div class="cost"><a href="#prices">${english ? 'Pricing' : 'Стоимость'} ↓</a><a href="#contacts" data-choice="${id}">${english ? 'Book now' : 'Записаться'} ↗</a></div>
       </div>
     </article>`)
 })
 document.querySelectorAll('[data-choice]').forEach(link => {
-  link.onclick = () => { select.selectedIndex = Number(link.dataset.choice) }
+  link.onclick = () => {
+    const key = link.dataset.choice
+    promptOption.text = english ? 'Choose a service' : 'Выберите услугу'
+    if (key === 'cv' || key === 'interview') {
+      select.value = ''
+      select.options[0].text = (english ? 'Choose an option · ' : 'Выберите вариант · ') + groupTitles[key === 'cv' ? 1 : 2]
+    } else select.value = key
+    select.dispatchEvent(new Event('input', { bubbles: true }))
+  }
 })
 const menu = document.querySelector('#menu')
 const toggle = document.querySelector('#toggle')
@@ -141,14 +179,58 @@ for (let i=0; i<35; i++) {
   wave.append(line)
 }
 const fallback = document.querySelector('#fallback')
-form.oninput = () => {fallback.hidden = true}
+const draft = fallback.querySelector('textarea')
+const statusText = document.querySelector('#receipt')
+const copy = document.querySelector('#copy')
+const sent = document.querySelector('#sent')
+form.oninput = () => {
+  fallback.hidden = true
+  statusText.hidden = true
+}
 form.onsubmit = event => {
   event.preventDefault()
   const data = Object.fromEntries(new FormData(form))
-  const body = [data.person, data.contact, data.service, data.message].join('\n')
+  const service = select.selectedOptions[0].text
+  const telegram = event.submitter?.value === 'telegram'
+  const heading = english ? 'Hello Natalia! I’d like to book a session.' : 'Здравствуйте, Наталья! Хочу записаться.'
+  const body = [heading, service, data.person.trim(), data.contact.trim(), data.message.trim()].filter(Boolean).join('\n')
+  draft.value = body
+  copy.textContent = english ? 'Copy message' : 'Скопировать текст'
+  fallback.querySelector('p').textContent = telegram
+    ? (english ? 'Send your message to @dentgrasp in Telegram. If the draft is missing, copy it below.' : 'Отправьте сообщение @dentgrasp в Telegram. Если текст не появился, скопируйте его ниже.')
+    : (english ? 'Send your email to dentgrasp@gmail.com. If the app didn’t open, copy the text below.' : 'Отправьте письмо на dentgrasp@gmail.com. Если почта не открылась, скопируйте текст ниже.')
   fallback.hidden = false
-  fallback.querySelector('textarea').value = body
-  location.href = 'mailto:dentgrasp@gmail.com?subject='+encodeURIComponent('DentGrasp — '+data.service)+'&body='+encodeURIComponent(body)
+  statusText.hidden = true
+  fallback.scrollIntoView({block:'nearest'})
+  if (telegram) window.open('https://t.me/dentgrasp?text=' + encodeURIComponent(body), '_blank', 'noopener,noreferrer')
+  else location.href = 'mailto:dentgrasp@gmail.com?subject='+encodeURIComponent('DentGrasp · '+service)+'&body='+encodeURIComponent(body)
+}
+copy.onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(draft.value)
+    copy.textContent = english ? 'Copied' : 'Скопировано'
+  } catch {
+    draft.select()
+    copy.textContent = english ? 'Select Copy on your device' : 'Нажмите «Копировать» на устройстве'
+  }
+}
+sent.onclick = () => {
+  fallback.hidden = true
+  form.reset()
+  select.value = 'free'
+  draft.value = ''
+  statusText.hidden = false
+  statusText.focus()
+}
+
+const quickChat = document.querySelector('.quick-chat')
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(() => {
+    quickChat.hidden = document.querySelector('.hero').getBoundingClientRect().bottom > 0 ||
+      document.querySelector('#contacts').getBoundingClientRect().top < window.innerHeight
+  })
+  observer.observe(document.querySelector('.hero'))
+  observer.observe(document.querySelector('#contacts'))
 }
 
 const languageLink = document.querySelector('.languages a')
